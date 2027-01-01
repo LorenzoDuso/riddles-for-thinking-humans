@@ -8,4 +8,4 @@ What is the probability that each of the randomly assigned five couples consists
 
 
 ### Question 2:
-If you haven't done it yet, write the solution of Question 1 for a generic number of $N$ men and $N$ women (i. e. $2N$ total participants). Next, derive the asymptotic behavior of the obtained solution for large $N$.
+If you haven't done it yet, write the solution of Question 1 for a generic number of $n$ men and $n$ women (i. e. $2n$ total participants). Next, derive the asymptotic behavior of the obtained solution for large $n$.
